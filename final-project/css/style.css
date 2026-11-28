@@ -2,3 +2,10 @@ span.redacted {
     color: black;
     background-color: black;
 }
+
+.autopsy-report-div{
+    width: 15rem;
+    outline-style: solid;
+    outline-width: 3px;
+    outline-color: black;
+}
